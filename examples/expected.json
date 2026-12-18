@@ -1,0 +1,104 @@
+{
+  "total": 9,
+  "released": 4,
+  "held": 5,
+  "rows": [
+    {
+      "id": "a1",
+      "source": "us-orders",
+      "raw": "03/04/2026",
+      "profile": "MDY",
+      "status": "ok_contract",
+      "normalized": "2026-03-04",
+      "candidates": [],
+      "rule_id": "DG-02"
+    },
+    {
+      "id": "b1",
+      "source": "uk-orders",
+      "raw": "03/04/2026",
+      "profile": "DMY",
+      "status": "ok_contract",
+      "normalized": "2026-04-03",
+      "candidates": [],
+      "rule_id": "DG-02"
+    },
+    {
+      "id": "c1",
+      "source": "legacy-upload",
+      "raw": "03/04/2026",
+      "profile": null,
+      "status": "ambiguous",
+      "normalized": null,
+      "candidates": [
+        "2026-03-04",
+        "2026-04-03"
+      ],
+      "rule_id": "DG-03"
+    },
+    {
+      "id": "c2",
+      "source": "legacy-upload",
+      "raw": "21/08/2026",
+      "profile": null,
+      "status": "needs_contract",
+      "normalized": null,
+      "candidates": [
+        "2026-08-21"
+      ],
+      "rule_id": "DG-04"
+    },
+    {
+      "id": "d1",
+      "source": "api",
+      "raw": "2026-03-04",
+      "profile": null,
+      "status": "ok_iso",
+      "normalized": "2026-03-04",
+      "candidates": [],
+      "rule_id": "DG-01"
+    },
+    {
+      "id": "e1",
+      "source": "tw-orders",
+      "raw": "113/02/29",
+      "profile": "ROC_YMD",
+      "status": "ok_contract",
+      "normalized": "2024-02-29",
+      "candidates": [],
+      "rule_id": "DG-02"
+    },
+    {
+      "id": "e2",
+      "source": "tw-orders",
+      "raw": "112/02/29",
+      "profile": "ROC_YMD",
+      "status": "invalid",
+      "normalized": null,
+      "candidates": [],
+      "rule_id": "DG-05"
+    },
+    {
+      "id": "a2",
+      "source": "us-orders",
+      "raw": "21/08/2026",
+      "profile": "MDY",
+      "status": "profile_conflict",
+      "normalized": null,
+      "candidates": [
+        "2026-08-21"
+      ],
+      "rule_id": "DG-07"
+    },
+    {
+      "id": "c3",
+      "source": "legacy-upload",
+      "raw": "",
+      "profile": null,
+      "status": "missing",
+      "normalized": null,
+      "candidates": [],
+      "rule_id": "DG-06"
+    }
+  ]
+}
