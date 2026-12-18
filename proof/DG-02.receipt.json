@@ -1,0 +1,116 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "6f565a22226e5c21bfb6743c7212ee8ba46f76e180da1cdf01ce7bf0d830363e",
+    "stateRoot": "sha256-10770f0c97aafb007236ad2b178b9d1010f37d84feec27208622c168bbe0a9c0"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_480411da409149b29baff394",
+    "createdAt": "2026-12-18T01:22:12.729Z",
+    "imageId": "skills",
+    "byteSha256": "6f565a22226e5c21bfb6743c7212ee8ba46f76e180da1cdf01ce7bf0d830363e",
+    "stateRoot": "sha256-10770f0c97aafb007236ad2b178b9d1010f37d84feec27208622c168bbe0a9c0",
+    "query": "documented source contract MDY DMY Gregorian",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 16,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-10770f0c97aafb007236ad2b178b9d1010f37d84feec27208622c168bbe0a9c0",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "documented",
+              "phrase": false
+            },
+            {
+              "text": "source",
+              "phrase": false
+            },
+            {
+              "text": "contract",
+              "phrase": false
+            },
+            {
+              "text": "mdy",
+              "phrase": false
+            },
+            {
+              "text": "dmy",
+              "phrase": false
+            },
+            {
+              "text": "gregorian",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-4f5098829b8f6ea58c38bb6fd0da74479392a796a0e4d68805929a1958635a23",
+      "hits": [
+        {
+          "objectId": "sha256-2909d2f507656121ec28a41537283964acfa64fb7e46ae6cabd5a0b6a5b8eebf",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-4a317f844c0db9dea13f65cbd23729a37e7cf74f84cdfedd496808143492ae81"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-10770f0c97aafb007236ad2b178b9d1010f37d84feec27208622c168bbe0a9c0",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-4f5098829b8f6ea58c38bb6fd0da74479392a796a0e4d68805929a1958635a23",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-2909d2f507656121ec28a41537283964acfa64fb7e46ae6cabd5a0b6a5b8eebf",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-641ce74a2007a9f00bc25b176fb7f5852a4179679bbc3d66a5d5bbc762f00db7"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-2909d2f507656121ec28a41537283964acfa64fb7e46ae6cabd5a0b6a5b8eebf",
+        "start": 0,
+        "end": 419
+      }
+    ]
+  }
+}
